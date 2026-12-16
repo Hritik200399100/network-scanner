@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#111827"/>
+<rect x="28" y="24" width="1544" height="852" rx="18" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+<path d="M46 24h1508a18 18 0 0 1 18 18v40H28V42a18 18 0 0 1 18-18z" fill="#1f2937"/>
+<circle cx="58" cy="53" r="8" fill="#f87171"/><circle cx="88" cy="53" r="8" fill="#fbbf24"/><circle cx="118" cy="53" r="8" fill="#34d399"/>
+<text x="800" y="61" text-anchor="middle" fill="#e5e7eb" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="bold">Kali Linux — Network Scanner Demo</text>
+<g font-family="DejaVu Sans Mono,monospace" font-size="24">
+<text x="78" y="160" fill="#93c5fd">(.venv) kali@kali:~/Downloads/network-scanner$</text>
+<text x="78" y="232" fill="#f8fafc">$ python3 scanner.py 127.0.0.1 --ports 8080</text>
+<text x="78" y="304" fill="#fbbf24">[!] Scan only systems/networks you own or have explicit permission to test.</text>
+<text x="78" y="376" fill="#cbd5e1">[*] Checking 1 host(s), 1 port(s), 1 TCP checks.</text>
+<text x="78" y="448" fill="#4ade80">[+] 127.0.0.1:8080/tcp OPEN (http-alt)</text>
+<text x="78" y="520" fill="#cbd5e1">[*] Progress 1/1</text>
+<text x="78" y="592" fill="#4ade80">[+] Done: 1 open port(s). Reports:</text>
+<text x="110" y="664" fill="#cbd5e1">reports/scan-20261216T084505Z.json</text>
+<text x="110" y="736" fill="#cbd5e1">reports/scan-20261216T084505Z.csv</text>
+</g>
+<path d="M72 790H1528" stroke="#334155" stroke-width="2"/>
+<text x="78" y="830" fill="#94a3b8" font-family="DejaVu Sans Mono,monospace" font-size="18">Demonstration target: 127.0.0.1 (localhost)  |  TCP port: 8080</text>
+</svg>
