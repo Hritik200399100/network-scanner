@@ -53,3 +53,10 @@ python3 -m unittest discover -s tests -v
 
 ## Limitations and responsible use
 Only scan systems and networks you own or have explicit permission to assess. This tool checks TCP connectivity; it does not establish that a service is vulnerable. A missing result may mean closed, filtered, or unreachable. Service labels come from the local operating system's service database and are not verified service banners. This is an educational tool, not a replacement for a professional assessment.
+
+
+## Demonstration
+
+The scanner was tested against a temporary HTTP server running on the local Kali Linux machine. It detected TCP port 8080 as open and generated JSON and CSV reports.
+
+![Network Scanner localhost port detection demo](docs/network-scanner-demo.svg)
