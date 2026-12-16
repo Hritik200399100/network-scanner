@@ -12,8 +12,12 @@ def parse_targets(value):
     except ValueError as e: raise argparse.ArgumentTypeError(str(e))
     if not isinstance(net, ipaddress.IPv4Network) or not (net.is_private or net.is_loopback or net.is_link_local):
         raise argparse.ArgumentTypeError("Only private, loopback, or link-local IPv4 targets are allowed.")
+    # Check the address count BEFORE expanding the network into a list.
+    # This prevents huge CIDR ranges (for example /8) from exhausting memory.
+    host_count = net.num_addresses if net.prefixlen >= 31 else max(0, net.num_addresses - 2)
+    if host_count > 256:
+        raise argparse.ArgumentTypeError("Maximum target range is 256 addresses.")
     hosts = [str(x) for x in net.hosts()] if net.prefixlen < 31 else [str(x) for x in net]
-    if len(hosts) > 256: raise argparse.ArgumentTypeError("Maximum target range is 256 addresses.")
     return hosts
 
 def parse_ports(value):
